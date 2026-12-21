@@ -1,0 +1,9 @@
+.venv/
+raw/
+*.db
+*.vtt
+*.info.json
+archive.txt
+download.log
+.env
+.git/
